@@ -1,0 +1,9 @@
+{
+  "name": "English Coach",
+  "short_name": "English",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fffaf4",
+  "theme_color": "#e8710a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

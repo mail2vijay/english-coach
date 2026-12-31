@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="saffron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="0.55" stop-color="#f5860f"/>
+      <stop offset="1" stop-color="#c2560a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#saffron)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="6"/>
+  <!-- A speech bubble (speaking) with a graduation cap (learning). -->
+  <path d="M164 122h184a44 44 0 0 1 44 44v140a44 44 0 0 1-44 44H250l-78 62v-62h-8a44 44 0 0 1-44-44V166a44 44 0 0 1 44-44z" fill="#fff"/>
+  <path d="M256 170l100 46-100 46-100-46z" fill="#d96c06"/>
+  <path d="M196 248v38c30 30 90 30 120 0v-38l-60 28z" fill="#b4530a"/>
+  <path d="M350 220v62" stroke="#d96c06" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="350" cy="292" r="12" fill="#d96c06"/>
+</svg>
